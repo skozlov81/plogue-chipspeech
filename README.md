@@ -69,3 +69,4 @@ Yes. Load several instances or use the built-in multi-voice mode to stack differ
 Plogue Chipspeech is a product of Plogue Art et Technologie, Inc. Chip and speech emulation names are trademarks of their respective owners. Availability and features may differ between releases.
 
 <!-- m:0f48d2561c -->
+
